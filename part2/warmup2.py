@@ -1,9 +1,11 @@
 # WARM UP 2
+# string_times
 def string_times(str, n):
     return str*n
 
 
 
+# string_bits
 def string_bits(str):
     s = list(str)
     n = []
@@ -15,6 +17,7 @@ def string_bits(str):
 
 
 
+# front_times
 def front_times(str, n):
     if len(str) >= 3:
         return str[:3] * n
@@ -23,11 +26,13 @@ def front_times(str, n):
 
 
 
+# array_count9
 def array_count9(nums):
     return nums.count(9)
 
 
 
+# array123
 def array123(nums):
     try:
         if len(nums) > 0:
@@ -48,6 +53,7 @@ def array123(nums):
 
 
 
+# last2
 def last2(str):
     n = 0
     for i in range(len(str)-2):
@@ -57,6 +63,7 @@ def last2(str):
 
 
 
+# string_splosion
 def string_splosion(str):
     s = ""
     for i in range(len(str)+1):
@@ -65,6 +72,8 @@ def string_splosion(str):
 
 
 
+
+# array_front9
 def array_front9(nums):
     nined = False
     if len(nums) >= 2:
@@ -80,6 +89,8 @@ def array_front9(nums):
 
 
 
+
+# string_match
 def string_match(a, b):
     n = 0
 

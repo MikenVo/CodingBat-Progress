@@ -1,4 +1,5 @@
 # List - 2
+# sum13
 def sum13(nums):
     sum = 0
     i = 0
@@ -10,6 +11,7 @@ def sum13(nums):
             i += 1     
     return sum
 
+# centered_average
 def centered_average(nums):
     for i in range(len(nums)):                                    
         swapped = False                                           
@@ -31,10 +33,12 @@ def centered_average(nums):
                 sum += _
             return sum//len(nums)
 
+# big_diff
 def big_diff(nums):
     nums.sort()
     return nums[len(nums)-1] - nums[0]
 
+# count_evens
 def count_evens(nums):
     n = 0
     for i in nums:
@@ -42,30 +46,7 @@ def count_evens(nums):
             n += 1
     return n
 
-def sum67(nums):                          
-    sum = 0                                   
-    n = delete(nums)                          
-    for _ in n:                               
-        sum += _                                  
-    return sum                                        
-def delete(x):                                    
-    s = 0                                             
-    e = 0                                         
-    for i in range(len(x[s:])):                       
-        if s == 0 and x[i] == 6:              
-            s = i     
-        if x[i] == 7 and x[s] == 6:
-            e = i
-            break
-        else:
-            continue 
-    if s >= 0 and e > 0:
-        x = x[:s] + x[e+1:]
-        return delete(x)
-    else:
-        return x
-
-
+# sum67
 def sum67(nums):
     total = 0
     in_section = False
@@ -78,21 +59,9 @@ def sum67(nums):
             in_section = False
     return total
 
-print(sum67([1,6,2,6,3,7,8]))
-
-def sum(num):
-    sum = 0
-
-    while num > 0:
-        n = num % 10
-        sum += n
-        num //= 10
-    return sum
-
-def decode(n):
-    for i in range(n+1):
-        if i + sum(i) == n:
-            return i
-    return -1
-
-print(decode(1))
+# has22
+def has22(nums):
+    for i in range(len(nums)-1):
+        if nums[i] == 2 and nums[i+1] == 2:
+            return True
+    return False
